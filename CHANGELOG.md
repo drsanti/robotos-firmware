@@ -1,5 +1,14 @@
 # Firmware releases
 
+## 0.3.12 — 2026-11-29
+
+- User confirmed the new IMU/AXES layouts and fixed RMS/Peak positions look good.
+- Narrow gyroscope bars to −20..+20 rad/s for a more useful visual scale.
+  Values remain raw sensor-local rad/s; only bar scaling and labels change.
+- Native rendering tests verify the updated scale as well as signed/invalid
+  readings and fixed text positions. Both boards built, flashed and passed
+  matching-image and heap-integrity checks; NVS/model partitions are unchanged.
+
 ## 0.3.11 — 2026-11-29
 
 - ws28p separates a visual IMU level from an AXES page. The level keeps the moving
@@ -13,7 +22,7 @@
 - Both board builds and native layout/render tests passed, including digit growth,
   signed/zero/invalid/clipped bars and bubble bounds. Both boards were flashed and
   passed running-image identity and heap-integrity checks. NVS and model partitions
-  remained byte-identical. Physical acceptance of the new layouts is pending.
+  remained byte-identical. User subsequently confirmed both new layouts look good.
 
 ## 0.3.10 — 2026-11-29
 

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "board": "es3c28p",
-  "version": "0.3.11",
+  "version": "0.3.12",
   "source": "esp-idf-size",
-  "appSha256": "32925a17cf30fa5b83b1d5d243a82d868804e6b9b2e289b1f4188e420896a1c9",
-  "elfSha256": "d3b45dd058132fe12ab8b65f7e1b4dd8c1941c1151aeebcad0abec2a417cabe7",
+  "appSha256": "3c06582be23e3e0ade613054420389319d4d214d5735e26158993b705d4632a1",
+  "elfSha256": "9b5170eb6bb718115675024ac48f0376f537fe5ae5a7c0d9d8ecb7c8623f5a28",
   "imageBytes": 1642496,
-  "linkedBytes": 1642384,
+  "linkedBytes": 1642380,
   "regions": [
     {
       "name": "Flash Code",
-      "used": 1269082,
+      "used": 1269078,
       "capacity": null,
       "sections": {
-        ".text": 1269082
+        ".text": 1269078
       }
     },
     {
@@ -86,10 +86,10 @@
     },
     {
       "name": "libmain.a",
-      "size": 125506,
+      "size": 125502,
       "memory": {
         "DIRAM": 67109,
-        "Flash Code": 46775,
+        "Flash Code": 46771,
         "External RAM": 9748,
         "Flash Data": 1874,
         "IRAM": 0,
@@ -4052,12 +4052,12 @@
       }
     },
     {
-      "name": "page_imu.c.obj",
-      "size": 1874,
+      "name": "i2c_common.c.obj",
+      "size": 1872,
       "memory": {
-        "Flash Code": 1840,
-        "Flash Data": 30,
-        "DIRAM": 4,
+        "Flash Code": 1764,
+        "Flash Data": 88,
+        "DIRAM": 20,
         "IRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
@@ -4065,12 +4065,12 @@
       }
     },
     {
-      "name": "i2c_common.c.obj",
-      "size": 1872,
+      "name": "page_imu.c.obj",
+      "size": 1870,
       "memory": {
-        "Flash Code": 1764,
-        "Flash Data": 88,
-        "DIRAM": 20,
+        "Flash Code": 1836,
+        "Flash Data": 30,
+        "DIRAM": 4,
         "IRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
