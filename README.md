@@ -4,7 +4,32 @@ Canonical public distribution of the RobotOS board application for **es3c28p**
 (microphone/RGB LED) and **ws28p** (IMU/RTC). Firmware source remains in the
 private `drsanti/firmware-esp32-s3-dev` repository.
 
-Current release: **0.3.6**, wire protocol **3**.
+Current release: **0.3.7**, wire protocol **3**.
+
+## Analyze MCU memory
+
+With RobotOS Edge **0.2.5 or newer**:
+
+```sh
+robotos memory-firmware --port COM5
+robotos memory-firmware --port COM5 --watch
+robotos memory-firmware --port COM5 --web
+robotos memory-firmware --port COM17 --json
+robotos memory-firmware --port COM17 --check-integrity
+```
+
+Reports allocator-managed internal RAM, PSRAM, the overlapping DMA-capable pool,
+minimum free space, largest blocks, block counts, task stack low-water marks and
+flash partition capacity. The optional integrity check reads allocator metadata;
+it does not stress RAM or dump its contents. Task IDs avoid expired task-name
+pointers. Stack allocation sizes, CPU load and filesystem/NVS utilization are not
+reported. The firmware uses bounded static diagnostic buffers and trace support,
+so its memory baseline includes that instrumentation overhead.
+
+`--web` opens a local-only dashboard with a live timeline, pool selection,
+pause-view and JSON export. Keep the terminal running. `--demo --web` provides
+clearly labelled synthetic data without opening a board. Pause Studio automatic
+connection before using the serial CLI.
 
 ## Flash a board
 
@@ -21,7 +46,7 @@ update to `main` cannot mix files from different releases. Older CLIs do not
 automatically use this repository; upgrade the SDK first. Serial ports differ
 between computers; pause Studio automatic connection before using the CLI.
 
-For an offline bundle, clone/download the **v0.3.6** tag and use:
+For an offline bundle, clone/download the **v0.3.7** tag and use:
 
 ```sh
 robotos flash-firmware --board es3c28p --port COM5 --from-dir ./fw/es3c28p

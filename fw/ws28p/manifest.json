@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "board": "ws28p",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "protocol": 3,
-  "releaseRef": "v0.3.6",
+  "releaseRef": "v0.3.7",
   "files": {
     "flash_args": {
       "size": 124,
@@ -11,15 +11,15 @@
     },
     "bootloader.bin": {
       "size": 21120,
-      "sha256": "e0adec330bad28866261e9bc6a92b13950fe4478c81c06ad4c80a27c14b2574b"
+      "sha256": "fba713e700562755d1b201b6a5e3707e8879eee814184b69c16bf5aa88990e51"
     },
     "partition-table.bin": {
       "size": 3072,
       "sha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50"
     },
     "robotos_board.bin": {
-      "size": 1602656,
-      "sha256": "2be621ac1918db127aee837a72af2dc863ee2949a1c6d54deebc2082eb7b9523"
+      "size": 1613952,
+      "sha256": "770dd64c014ce5286c3f4f9adaeae8be6fa1b9dc8b2e50aa71a66ddff3498805"
     },
     "flasher_args.json": {
       "size": 791,
@@ -27,7 +27,7 @@
     },
     "firmware-capabilities.json": {
       "size": 324,
-      "sha256": "ce58afcac92b703d3f7ca93926fea63e86b7b1cdf5c10f36bee1da7b67621445"
+      "sha256": "10cedbb6765efb78f9eb6d4bbc3816c31021843b105f14cc0f2a000399c7705e"
     }
   }
 }
