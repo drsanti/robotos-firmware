@@ -1,5 +1,20 @@
 # Firmware releases
 
+## 0.3.9 — 2026-11-29
+
+- Board-aware HOME overview replaces the generic wave/LED demo dashboard.
+  es3c28p shows real microphone/speech information; ws28p shows real motion and
+  RTC readings. Hardware inventory is derived from board capability flags.
+- RGB title indicator is absent on ws28p. Node names use their actual board
+  model instead of the fixed `imu_01`. WAVE is labelled as a software tool.
+- Cached text updates avoid continuously redrawing synthetic wave traces.
+- Both boards built, flashed with written-hash verification, and passed live
+  memory identity/integrity checks. NVS and model partitions were byte-identical
+  before and after this update. User confirmed both physical HOME screens match.
+- Host HOME profile/text-bound/redraw tests, tab navigation and existing five
+  communication/network regression suites passed. No new speech-accuracy or
+  long-duration phone BLE claim.
+
 ## 0.3.8 — 2026-11-29
 
 - Compiler memory summaries and detailed component/object contributions in

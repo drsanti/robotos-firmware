@@ -4,7 +4,12 @@ Canonical public distribution of the RobotOS board application for **es3c28p**
 (microphone/RGB LED) and **ws28p** (IMU/RTC). Firmware source remains in the
 private `drsanti/firmware-esp32-s3-dev` repository.
 
-Current release: **0.3.8**, wire protocol **3**.
+Current release: **0.3.9**, wire protocol **3**.
+
+The on-board HOME page follows the hardware inventory: es3c28p shows Voice + RGB,
+microphone levels and speech status; ws28p shows Motion + RTC, acceleration,
+rotation rate and RTC time. Unsupported sensor/LED indicators are omitted.
+Battery and link counters are shared. WAVE is explicitly a software generator.
 
 ## Analyze MCU memory
 

@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
   "board": "ws28p",
-  "version": "0.3.8",
+  "version": "0.3.9",
   "source": "esp-idf-size",
-  "appSha256": "02526d4bd2c893e7457980e4b46b359bb3c53c1b45cb0faa8232a0d18e51537d",
-  "elfSha256": "0d4540286dc5e5e2fa9ba42ad1cedd6457f11c9c8c123a7f9ea60564dd444684",
-  "imageBytes": 1614128,
-  "linkedBytes": 1614008,
+  "appSha256": "93d8b04fa0de5b29e0835aaaef48a0166a32247c69e16846c4f9d920645f241f",
+  "elfSha256": "cde80a3c3a3ecdfcdd738d3e8937cc4e1114bc346a4dbaa2bd34ade12c850483",
+  "imageBytes": 1615344,
+  "linkedBytes": 1615220,
   "regions": [
     {
       "name": "Flash Code",
-      "used": 1250290,
+      "used": 1251006,
       "capacity": null,
       "sections": {
-        ".text": 1250290
+        ".text": 1251006
       }
     },
     {
       "name": "Flash Data",
-      "used": 229220,
+      "used": 229716,
       "capacity": null,
       "sections": {
-        ".rodata": 228948,
+        ".rodata": 229444,
         ".appdesc": 256,
         ".tdata": 16
       }
     },
     {
       "name": "DIRAM",
-      "used": 224814,
+      "used": 225150,
       "capacity": 341760,
       "sections": {
-        ".bss": 106736,
+        ".bss": 107072,
         ".text": 90963,
         ".data": 27115
       }
@@ -99,9 +99,9 @@
     },
     {
       "name": "libesp_stdio.a",
-      "size": 119877,
+      "size": 120393,
       "memory": {
-        "Flash Data": 118664,
+        "Flash Data": 119180,
         "Flash Code": 1173,
         "DIRAM": 40,
         "IRAM": 0,
@@ -112,12 +112,12 @@
     },
     {
       "name": "libmain.a",
-      "size": 118697,
+      "size": 119719,
       "memory": {
-        "DIRAM": 66329,
-        "Flash Code": 40869,
+        "DIRAM": 66665,
+        "Flash Code": 41573,
         "External RAM": 9748,
-        "Flash Data": 1751,
+        "Flash Data": 1733,
         "IRAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -164,9 +164,9 @@
     },
     {
       "name": "libbtdm_app.a",
-      "size": 97130,
+      "size": 97134,
       "memory": {
-        "Flash Code": 61502,
+        "Flash Code": 61506,
         "DIRAM": 21313,
         "Flash Data": 14315,
         "IRAM": 0,
@@ -1154,9 +1154,9 @@
   "files": [
     {
       "name": "stdio_vfs.c.obj",
-      "size": 119877,
+      "size": 120393,
       "memory": {
-        "Flash Data": 118664,
+        "Flash Data": 119180,
         "Flash Code": 1173,
         "DIRAM": 40,
         "IRAM": 0,
@@ -1180,11 +1180,11 @@
     },
     {
       "name": "app_ui.c.obj",
-      "size": 27229,
+      "size": 28482,
       "memory": {
-        "DIRAM": 22439,
-        "Flash Code": 4726,
-        "Flash Data": 64,
+        "DIRAM": 22775,
+        "Flash Code": 5627,
+        "Flash Data": 80,
         "IRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
@@ -1219,10 +1219,10 @@
     },
     {
       "name": "app_net.c.obj",
-      "size": 23825,
+      "size": 23821,
       "memory": {
         "DIRAM": 18573,
-        "Flash Code": 5028,
+        "Flash Code": 5024,
         "Flash Data": 224,
         "IRAM": 0,
         "External RAM": 0,
@@ -1609,9 +1609,9 @@
     },
     {
       "name": "llm_scan.o",
-      "size": 9660,
+      "size": 9656,
       "memory": {
-        "Flash Code": 9375,
+        "Flash Code": 9371,
         "DIRAM": 285,
         "IRAM": 0,
         "Flash Data": 0,
@@ -2649,12 +2649,12 @@
     },
     {
       "name": "app.c.obj",
-      "size": 3669,
+      "size": 3653,
       "memory": {
-        "Flash Code": 1941,
+        "Flash Code": 1937,
         "DIRAM": 1716,
-        "Flash Data": 12,
         "IRAM": 0,
+        "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -3156,9 +3156,9 @@
     },
     {
       "name": "llm_init.o",
-      "size": 2656,
+      "size": 2660,
       "memory": {
-        "Flash Code": 2656,
+        "Flash Code": 2660,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
@@ -5508,19 +5508,6 @@
       }
     },
     {
-      "name": "status.c.obj",
-      "size": 1043,
-      "memory": {
-        "Flash Code": 1021,
-        "Flash Data": 22,
-        "IRAM": 0,
-        "DIRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
       "name": "cipher_wrap.c.obj",
       "size": 1042,
       "memory": {
@@ -5873,9 +5860,9 @@
     },
     {
       "name": "bt_rw_v9.o",
-      "size": 943,
+      "size": 947,
       "memory": {
-        "Flash Code": 943,
+        "Flash Code": 947,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
@@ -6357,6 +6344,19 @@
       "size": 833,
       "memory": {
         "Flash Code": 833,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "status.c.obj",
+      "size": 832,
+      "memory": {
+        "Flash Code": 832,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
