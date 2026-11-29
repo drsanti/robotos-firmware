@@ -1,5 +1,20 @@
 # Firmware releases
 
+## 0.3.11 — 2026-11-29
+
+- ws28p separates a visual IMU level from an AXES page. The level keeps the moving
+  green bubble, adds concentric guides and three acceleration cards; AXES shows
+  six signed bars with visible zero markers and independent numeric columns.
+- Bubble travel is bounded within the circle, including diagonal acceleration.
+  Invalid readings show unavailable values; out-of-range bars show endpoint marks.
+- HOME acceleration/rotation, microphone RMS/Peak and link counters reserve fixed
+  numeric positions. Changing digit counts no longer shift neighboring fields.
+- Wire protocol, partition layout, sensor units and model processing are unchanged.
+- Both board builds and native layout/render tests passed, including digit growth,
+  signed/zero/invalid/clipped bars and bubble bounds. Both boards were flashed and
+  passed running-image identity and heap-integrity checks. NVS and model partitions
+  remained byte-identical. Physical acceptance of the new layouts is pending.
+
 ## 0.3.10 — 2026-11-29
 
 - Both boards omit WAVE. Legacy wave generators boot stopped; es3c28p no longer
