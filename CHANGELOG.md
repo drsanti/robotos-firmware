@@ -1,5 +1,23 @@
 # Firmware releases
 
+## 0.3.14 — 2026-11-29
+
+- Metadata-driven class names, roles, order and colors; no RGB-word recognition
+  assumptions. Current TensorFlow paths support 2–16 total classes.
+- RTM2 format 2 adds independent display RGB and a no-action flag. Format 1 and
+  existing persistent models remain supported. Background role suppresses action;
+  no action differs from explicit LED-off. Tensor dimensions are checked.
+- KWS uses model color metadata; Motion accepts optional host-supplied class color.
+  Both show exact swatches with readable text for dark/black colors. Compact TFT
+  IDs remain 1–15 ASCII characters. Protocol remains 3.
+- Both boards rebuilt/flashed and passed image identity and heap-integrity checks.
+  Native UI and host/package regressions passed. A synthetic 16-class model ran
+  on es3c28p and returned class 15 plus all 16 scores; ws28p accepted custom
+  name/color snapshots. These tests do not measure model accuracy.
+- Original model partitions and es3c28p NVS are byte-identical. ws28p refreshed
+  its PHY calibration blob; all user configuration entries remain unchanged.
+  Studio model artifacts are unchanged. Synthetic models/backups are not published.
+
 ## 0.3.13 — 2026-11-29
 
 - Implement the approved HOME alignment: ws28p sensor readings share X/Y/Z

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "board": "es3c28p",
-  "version": "0.3.13",
+  "version": "0.3.14",
   "protocol": 3,
-  "releaseRef": "v0.3.13",
+  "releaseRef": "v0.3.14",
   "files": {
     "flash_args": {
       "size": 124,
@@ -18,8 +18,8 @@
       "sha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50"
     },
     "robotos_board.bin": {
-      "size": 1643568,
-      "sha256": "3eb999b764794e6098dc859845482c6873f492ae09aa1db64692a93d0488cc79"
+      "size": 1644464,
+      "sha256": "c8521dd9574e1d4b29501d9311036f2c3c7993dabfa17c73532d3d305d632d18"
     },
     "flasher_args.json": {
       "size": 791,
@@ -27,39 +27,39 @@
     },
     "firmware-capabilities.json": {
       "size": 324,
-      "sha256": "1d8b0183c016ca3363ae39bda9a05eb3eb2f3b2230eae7b3c79c63b9102d03fa"
+      "sha256": "ac9451adcf86a351d65dac0a3ccebf3ced1f9ce5d38032c7b9c6ec4e02119fcf"
     }
   },
   "buildMemory": {
     "file": "memory-report.json",
-    "size": 276352,
-    "sha256": "0e3e0e5979cdf1fd87f926b63f86b6b359b19708930b2320b883024ae5d8d369",
-    "imageBytes": 1643568,
+    "size": 276351,
+    "sha256": "25818a949fa5e3ff2f910154c3a0e27a3dd366ca917dc5f28ea44469ac53c452",
+    "imageBytes": 1644464,
     "regions": [
       {
         "name": "Flash Code",
-        "used": 1270074,
+        "used": 1270954,
         "capacity": null,
         "sections": {
-          ".text": 1270074
+          ".text": 1270954
         }
       },
       {
         "name": "Flash Data",
-        "used": 234760,
+        "used": 234776,
         "capacity": null,
         "sections": {
-          ".rodata": 234488,
+          ".rodata": 234504,
           ".appdesc": 256,
           ".tdata": 16
         }
       },
       {
         "name": "DIRAM",
-        "used": 229698,
+        "used": 229714,
         "capacity": 341760,
         "sections": {
-          ".bss": 107496,
+          ".bss": 107512,
           ".text": 94663,
           ".data": 27539
         }

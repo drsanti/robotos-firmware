@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "board": "ws28p",
-  "version": "0.3.13",
+  "version": "0.3.14",
   "source": "esp-idf-size",
-  "appSha256": "462d076d626c8cd637876529f771d76c02e2cb782024b92cc397cf40248fe14c",
-  "elfSha256": "1169983e6c4d46a990423b48b65dcb276fb5c39f3d5a5cbd7d87faea841535bc",
-  "imageBytes": 1627488,
-  "linkedBytes": 1627376,
+  "appSha256": "57e54ff73f4c823351eb8648e5346583ff26aa557b6fe46666926f209cc16c66",
+  "elfSha256": "a2b852ed8e3e42a89c1349384763717bf97385ba9ce3c023653026efefa2cfb5",
+  "imageBytes": 1628352,
+  "linkedBytes": 1628240,
   "regions": [
     {
       "name": "Flash Code",
-      "used": 1262106,
+      "used": 1262970,
       "capacity": null,
       "sections": {
-        ".text": 1262106
+        ".text": 1262970
       }
     },
     {
@@ -86,10 +86,10 @@
     },
     {
       "name": "libmain.a",
-      "size": 126373,
+      "size": 126873,
       "memory": {
-        "DIRAM": 67111,
-        "Flash Code": 47769,
+        "DIRAM": 67115,
+        "Flash Code": 48265,
         "External RAM": 9748,
         "Flash Data": 1745,
         "IRAM": 0,
@@ -112,9 +112,9 @@
     },
     {
       "name": "libesp_stdio.a",
-      "size": 121277,
+      "size": 121289,
       "memory": {
-        "Flash Data": 120064,
+        "Flash Data": 120076,
         "Flash Code": 1173,
         "DIRAM": 40,
         "IRAM": 0,
@@ -229,10 +229,10 @@
     },
     {
       "name": "librobotos_ml.a",
-      "size": 53906,
+      "size": 54222,
       "memory": {
         "External RAM": 22296,
-        "Flash Code": 14830,
+        "Flash Code": 15146,
         "Flash Data": 14212,
         "DIRAM": 2568,
         "IRAM": 0,
@@ -294,11 +294,11 @@
     },
     {
       "name": "librobotos_speech.a",
-      "size": 32274,
+      "size": 32302,
       "memory": {
-        "DIRAM": 14245,
+        "DIRAM": 14249,
         "External RAM": 9604,
-        "Flash Code": 8425,
+        "Flash Code": 8449,
         "IRAM": 0,
         "Flash Data": 0,
         "RTC FAST": 0,
@@ -424,9 +424,9 @@
     },
     {
       "name": "libesp_driver_i2s.a",
-      "size": 10019,
+      "size": 10035,
       "memory": {
-        "Flash Code": 9638,
+        "Flash Code": 9654,
         "Flash Data": 357,
         "DIRAM": 24,
         "IRAM": 0,
@@ -1154,9 +1154,9 @@
   "files": [
     {
       "name": "stdio_vfs.c.obj",
-      "size": 121277,
+      "size": 121289,
       "memory": {
-        "Flash Data": 120064,
+        "Flash Data": 120076,
         "Flash Code": 1173,
         "DIRAM": 40,
         "IRAM": 0,
@@ -1167,11 +1167,11 @@
     },
     {
       "name": "robotos_speech.c.obj",
-      "size": 32274,
+      "size": 32302,
       "memory": {
-        "DIRAM": 14245,
+        "DIRAM": 14249,
         "External RAM": 9604,
-        "Flash Code": 8425,
+        "Flash Code": 8449,
         "IRAM": 0,
         "Flash Data": 0,
         "RTC FAST": 0,
@@ -1180,13 +1180,26 @@
     },
     {
       "name": "app_ui.c.obj",
-      "size": 28590,
+      "size": 28594,
       "memory": {
-        "DIRAM": 22835,
+        "DIRAM": 22839,
         "Flash Code": 5675,
         "Flash Data": 80,
         "IRAM": 0,
         "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "ml_tflite_v2.c.obj",
+      "size": 26270,
+      "memory": {
+        "External RAM": 22296,
+        "Flash Code": 3880,
+        "DIRAM": 94,
+        "IRAM": 0,
+        "Flash Data": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
       }
@@ -1200,19 +1213,6 @@
         "IRAM": 0,
         "DIRAM": 0,
         "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "ml_tflite_v2.c.obj",
-      "size": 25954,
-      "memory": {
-        "External RAM": 22296,
-        "Flash Code": 3564,
-        "DIRAM": 94,
-        "IRAM": 0,
-        "Flash Data": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
       }
@@ -1401,9 +1401,9 @@
     },
     {
       "name": "mul_common.cc.obj",
-      "size": 13549,
+      "size": 13545,
       "memory": {
-        "Flash Code": 13537,
+        "Flash Code": 13533,
         "Flash Data": 12,
         "IRAM": 0,
         "DIRAM": 0,
@@ -3052,9 +3052,9 @@
     },
     {
       "name": "i2s_std.c.obj",
-      "size": 2771,
+      "size": 2775,
       "memory": {
-        "Flash Code": 2669,
+        "Flash Code": 2673,
         "Flash Data": 102,
         "IRAM": 0,
         "DIRAM": 0,
@@ -3305,6 +3305,19 @@
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Code": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "page_motion_ml.c.obj",
+      "size": 2452,
+      "memory": {
+        "Flash Code": 2158,
+        "DIRAM": 294,
+        "IRAM": 0,
+        "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -3578,19 +3591,6 @@
         "Flash Data": 115,
         "DIRAM": 38,
         "IRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "page_motion_ml.c.obj",
-      "size": 2203,
-      "memory": {
-        "Flash Code": 1909,
-        "DIRAM": 294,
-        "IRAM": 0,
-        "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -4001,9 +4001,9 @@
     },
     {
       "name": "esp_psa_its.c.obj",
-      "size": 1889,
+      "size": 1881,
       "memory": {
-        "Flash Code": 1856,
+        "Flash Code": 1848,
         "Flash Data": 33,
         "IRAM": 0,
         "DIRAM": 0,
@@ -4377,10 +4377,10 @@
       }
     },
     {
-      "name": "softmax_common.cc.obj",
-      "size": 1650,
+      "name": "psa_crypto_ecp.c.obj",
+      "size": 1647,
       "memory": {
-        "Flash Code": 1650,
+        "Flash Code": 1647,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
@@ -4390,10 +4390,10 @@
       }
     },
     {
-      "name": "psa_crypto_ecp.c.obj",
-      "size": 1647,
+      "name": "softmax_common.cc.obj",
+      "size": 1642,
       "memory": {
-        "Flash Code": 1647,
+        "Flash Code": 1642,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
@@ -4781,9 +4781,9 @@
     },
     {
       "name": "esp_bignum.c.obj",
-      "size": 1389,
+      "size": 1385,
       "memory": {
-        "Flash Code": 1224,
+        "Flash Code": 1220,
         "DIRAM": 126,
         "Flash Data": 31,
         "IRAM": 8,
@@ -4836,6 +4836,19 @@
       "size": 1361,
       "memory": {
         "Flash Code": 1361,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "page_kws.c.obj",
+      "size": 1357,
+      "memory": {
+        "Flash Code": 1357,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
@@ -4975,19 +4988,6 @@
       }
     },
     {
-      "name": "page_kws.c.obj",
-      "size": 1260,
-      "memory": {
-        "Flash Code": 1260,
-        "IRAM": 0,
-        "DIRAM": 0,
-        "Flash Data": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
       "name": "psa_crypto_driver_esp_rsa_ds.c.obj",
       "size": 1259,
       "memory": {
@@ -5118,6 +5118,19 @@
       }
     },
     {
+      "name": "psa_crypto_driver_esp_hmac_transparent.c.obj",
+      "size": 1201,
+      "memory": {
+        "Flash Code": 1201,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
       "name": "ble_hs_pvcy.c.obj",
       "size": 1199,
       "memory": {
@@ -5148,19 +5161,6 @@
       "size": 1198,
       "memory": {
         "Flash Code": 1198,
-        "IRAM": 0,
-        "DIRAM": 0,
-        "Flash Data": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "psa_crypto_driver_esp_hmac_transparent.c.obj",
-      "size": 1197,
-      "memory": {
-        "Flash Code": 1197,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
@@ -5392,9 +5392,9 @@
     },
     {
       "name": "single_arena_buffer_allocator.cc.obj",
-      "size": 1106,
+      "size": 1110,
       "memory": {
-        "Flash Code": 1014,
+        "Flash Code": 1018,
         "Flash Data": 92,
         "IRAM": 0,
         "DIRAM": 0,
@@ -6041,12 +6041,12 @@
       }
     },
     {
-      "name": "dequantize.cc.obj",
-      "size": 909,
+      "name": "motion_display.c.obj",
+      "size": 912,
       "memory": {
-        "Flash Code": 909,
+        "Flash Code": 848,
+        "DIRAM": 64,
         "IRAM": 0,
-        "DIRAM": 0,
         "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
@@ -6055,12 +6055,25 @@
     },
     {
       "name": "sha.c.obj",
-      "size": 906,
+      "size": 910,
       "memory": {
-        "Flash Code": 854,
+        "Flash Code": 858,
         "Flash Data": 28,
         "DIRAM": 24,
         "IRAM": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "dequantize.cc.obj",
+      "size": 909,
+      "memory": {
+        "Flash Code": 909,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -6522,19 +6535,6 @@
       }
     },
     {
-      "name": "motion_display.c.obj",
-      "size": 786,
-      "memory": {
-        "Flash Code": 722,
-        "DIRAM": 64,
-        "IRAM": 0,
-        "Flash Data": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
       "name": "cache_err_int.c.obj",
       "size": 774,
       "memory": {
@@ -6821,19 +6821,6 @@
       }
     },
     {
-      "name": "add_common.cc.obj",
-      "size": 739,
-      "memory": {
-        "Flash Code": 727,
-        "Flash Data": 12,
-        "IRAM": 0,
-        "DIRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
       "name": "ble_hs_id.c.obj",
       "size": 739,
       "memory": {
@@ -6867,6 +6854,19 @@
         "IRAM": 20,
         "Flash Code": 0,
         "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "add_common.cc.obj",
+      "size": 731,
+      "memory": {
+        "Flash Code": 719,
+        "Flash Data": 12,
+        "IRAM": 0,
+        "DIRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -7159,6 +7159,19 @@
       }
     },
     {
+      "name": "quantization_util.cc.obj",
+      "size": 660,
+      "memory": {
+        "Flash Code": 660,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
       "name": "tcp.c.obj",
       "size": 660,
       "memory": {
@@ -7198,25 +7211,25 @@
       }
     },
     {
-      "name": "timekeeping.c.obj",
+      "name": "i2s_platform.c.obj",
       "size": 652,
       "memory": {
-        "Flash Code": 632,
-        "DIRAM": 20,
+        "Flash Code": 564,
+        "Flash Data": 64,
+        "DIRAM": 24,
         "IRAM": 0,
-        "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
       }
     },
     {
-      "name": "quantization_util.cc.obj",
-      "size": 648,
+      "name": "timekeeping.c.obj",
+      "size": 652,
       "memory": {
-        "Flash Code": 648,
+        "Flash Code": 632,
+        "DIRAM": 20,
         "IRAM": 0,
-        "DIRAM": 0,
         "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
@@ -7283,19 +7296,6 @@
         "Flash Data": 61,
         "IRAM": 0,
         "DIRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "i2s_platform.c.obj",
-      "size": 640,
-      "memory": {
-        "Flash Code": 552,
-        "Flash Data": 64,
-        "DIRAM": 24,
-        "IRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -7952,6 +7952,19 @@
       }
     },
     {
+      "name": "app_ml.c.obj",
+      "size": 538,
+      "memory": {
+        "Flash Code": 518,
+        "DIRAM": 20,
+        "IRAM": 0,
+        "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
       "name": "sar_periph_ctrl.c.obj",
       "size": 536,
       "memory": {
@@ -8024,19 +8037,6 @@
         "Flash Data": 24,
         "IRAM": 0,
         "DIRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "app_ml.c.obj",
-      "size": 514,
-      "memory": {
-        "Flash Code": 494,
-        "DIRAM": 20,
-        "IRAM": 0,
-        "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -9317,6 +9317,19 @@
       }
     },
     {
+      "name": "bignum_alt.c.obj",
+      "size": 344,
+      "memory": {
+        "Flash Code": 318,
+        "Flash Data": 26,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
       "name": "esp_nn_add_mt_esp32s3.c.obj",
       "size": 344,
       "memory": {
@@ -9350,19 +9363,6 @@
         "IRAM": 58,
         "DIRAM": 11,
         "Flash Data": 8,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "bignum_alt.c.obj",
-      "size": 340,
-      "memory": {
-        "Flash Code": 314,
-        "Flash Data": 26,
-        "IRAM": 0,
-        "DIRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
@@ -10201,19 +10201,6 @@
       }
     },
     {
-      "name": "flatbuffer_utils.cc.obj",
-      "size": 239,
-      "memory": {
-        "Flash Code": 239,
-        "IRAM": 0,
-        "DIRAM": 0,
-        "Flash Data": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
       "name": "libm_math_sf_tanh.c.o",
       "size": 239,
       "memory": {
@@ -10270,6 +10257,19 @@
       "size": 236,
       "memory": {
         "Flash Code": 236,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "flatbuffer_utils.cc.obj",
+      "size": 235,
+      "memory": {
+        "Flash Code": 235,
         "IRAM": 0,
         "DIRAM": 0,
         "Flash Data": 0,
@@ -12398,6 +12398,19 @@
       }
     },
     {
+      "name": "tensor_ctypes.cc.obj",
+      "size": 59,
+      "memory": {
+        "Flash Code": 59,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "Flash Data": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
       "name": "esp_rom_sys.c.obj",
       "size": 58,
       "memory": {
@@ -12496,19 +12509,6 @@
         "Flash Data": 4,
         "IRAM": 0,
         "DIRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "tensor_ctypes.cc.obj",
-      "size": 51,
-      "memory": {
-        "Flash Code": 51,
-        "IRAM": 0,
-        "DIRAM": 0,
-        "Flash Data": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0

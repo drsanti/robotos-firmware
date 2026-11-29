@@ -4,7 +4,7 @@ Canonical public distribution of the RobotOS board application for **es3c28p**
 (microphone/RGB LED) and **ws28p** (IMU/RTC). Firmware source remains in the
 private `drsanti/firmware-esp32-s3-dev` repository.
 
-Current release: **0.3.13**, wire protocol **3**.
+Current release: **0.3.14**, wire protocol **3**.
 
 The on-board HOME page follows the hardware inventory: es3c28p shows Voice + RGB,
 microphone levels and speech status; ws28p shows Motion + RTC, acceleration,
@@ -32,6 +32,20 @@ so changing digit counts do not move adjacent measurements. HOME uses a shared
 X/Y/Z sensor table, an RTC/battery information row where supported, and a TX/RX
 USB table with separate packet/error counts. Speech HOME retains microphone,
 RMS/Peak and recognition information in fixed fields.
+
+## User-defined classes
+
+Firmware 0.3.14 supports 2–16 classes in the current TensorFlow speech model
+format. Compatible Studio Motion also uses dynamic classes and roles. Names do
+not imply colors, actions or background behavior. Users choose class colors and
+map actions explicitly. Motion inference remains on the Studio host.
+
+New model packages separate class display color from LED actions. The TFT shows
+a class-color swatch with readable text; existing model packages remain supported.
+Compact TFT class IDs are 1–15 ASCII characters. Full display names are shown in
+Studio. Background is a role and can appear anywhere in model output order.
+Model/arena capacity checks still apply; legacy centroid packages retain their
+five-class capacity. Wire protocol stays at version 3.
 
 ## Analyze MCU memory
 
