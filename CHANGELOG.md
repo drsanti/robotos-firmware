@@ -1,5 +1,20 @@
 # Firmware releases
 
+## 0.3.13 — 2026-11-29
+
+- Implement the approved HOME alignment: ws28p sensor readings share X/Y/Z
+  columns with fixed units; RTC and battery occupy a compact information row.
+- Both boards show USB packets/errors under aligned TX/RX columns. Counters
+  reserve room for full 32-bit values. Speech HOME keeps microphone and speech
+  status in fixed value columns and retains the fixed RMS/Peak fields.
+- Missing sensor/time/battery readings are explicit; oversized vector values
+  show OVR. Error colors apply independently to TX and RX values.
+- Cached rows redraw only when their contents change. Native HOME tests cover
+  both board inventories, text bounds, digit growth, unavailable readings and
+  unchanged-state redraws.
+- Both board builds and flashes passed image identity and heap-integrity checks;
+  NVS/model partitions and Studio model artifacts remain unchanged.
+
 ## 0.3.12 — 2026-11-29
 
 - User confirmed the new IMU/AXES layouts and fixed RMS/Peak positions look good.

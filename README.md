@@ -4,7 +4,7 @@ Canonical public distribution of the RobotOS board application for **es3c28p**
 (microphone/RGB LED) and **ws28p** (IMU/RTC). Firmware source remains in the
 private `drsanti/firmware-esp32-s3-dev` repository.
 
-Current release: **0.3.12**, wire protocol **3**.
+Current release: **0.3.13**, wire protocol **3**.
 
 The on-board HOME page follows the hardware inventory: es3c28p shows Voice + RGB,
 microphone levels and speech status; ws28p shows Motion + RTC, acceleration,
@@ -28,7 +28,10 @@ sensor channels with centered zero markers. Gyroscope bars use a ±20 rad/s
 display range. Negative bars grow left and positive
 bars grow right, separate from fixed-width numbers. These are sensor-local views,
 not a world-frame orientation estimate. Live text fields reserve their positions
-so changing digit counts do not move adjacent measurements.
+so changing digit counts do not move adjacent measurements. HOME uses a shared
+X/Y/Z sensor table, an RTC/battery information row where supported, and a TX/RX
+USB table with separate packet/error counts. Speech HOME retains microphone,
+RMS/Peak and recognition information in fixed fields.
 
 ## Analyze MCU memory
 
