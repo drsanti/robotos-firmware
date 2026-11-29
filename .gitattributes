@@ -1,0 +1,5 @@
+*.bin binary
+*.json text eol=lf
+flash_args text eol=lf
+*.md text eol=lf
+*.py text eol=lf

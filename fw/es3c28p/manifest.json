@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "board": "es3c28p",
+  "version": "0.3.6",
+  "protocol": 3,
+  "releaseRef": "v0.3.6",
+  "files": {
+    "flash_args": {
+      "size": 124,
+      "sha256": "3290356a151c6e20a61d3e8c02fcb8cb5fba8692dc6021940384177caece2bc4"
+    },
+    "bootloader.bin": {
+      "size": 21120,
+      "sha256": "e0adec330bad28866261e9bc6a92b13950fe4478c81c06ad4c80a27c14b2574b"
+    },
+    "partition-table.bin": {
+      "size": 3072,
+      "sha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50"
+    },
+    "robotos_board.bin": {
+      "size": 1618736,
+      "sha256": "470f8ea57757899914b93b7aabe75f0aa89a650c5b9e776da572b25701d7d615"
+    },
+    "flasher_args.json": {
+      "size": 791,
+      "sha256": "e10840b95708bb37559b5b7338317df0c9d9da3e8fcf68d2b54846c84671ea3c"
+    },
+    "firmware-capabilities.json": {
+      "size": 324,
+      "sha256": "43c1b68653d50ff9ce8e6624174540df9c2ec061ac1499a74800040ad2818b97"
+    }
+  }
+}
