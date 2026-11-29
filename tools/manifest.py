@@ -21,8 +21,16 @@ def manifest(root,board):
     args=(folder/'flash_args').read_text().splitlines()
     if dict(line.split() for line in args[1:] if line.strip())!=layout['flash_files']:
         raise ValueError(f'{board}: flash_args does not match JSON layout')
-    return {'schemaVersion':1,'board':board,'version':version,'protocol':3,'releaseRef':f'v{version}',
+    result={'schemaVersion':1,'board':board,'version':version,'protocol':3,'releaseRef':f'v{version}',
             'files':{name:{'size':(folder/name).stat().st_size,'sha256':sha(name)} for name in FILES}}
+    report_path=folder/'memory-report.json'
+    if report_path.exists():
+        report=json.loads(report_path.read_text())
+        if report.get('schemaVersion')!=1 or report.get('board')!=board or report.get('version')!=version or report.get('appSha256')!=sha('robotos_board.bin'):
+            raise ValueError(f'{board}: build memory report does not match application')
+        result['buildMemory']={'file':'memory-report.json','size':report_path.stat().st_size,'sha256':sha('memory-report.json'),
+                               'imageBytes':report['imageBytes'],'regions':report['regions']}
+    return result
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--write',action='store_true');args=parser.parse_args()

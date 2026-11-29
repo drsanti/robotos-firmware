@@ -4,14 +4,17 @@ Canonical public distribution of the RobotOS board application for **es3c28p**
 (microphone/RGB LED) and **ws28p** (IMU/RTC). Firmware source remains in the
 private `drsanti/firmware-esp32-s3-dev` repository.
 
-Current release: **0.3.7**, wire protocol **3**.
+Current release: **0.3.8**, wire protocol **3**.
 
 ## Analyze MCU memory
 
-With RobotOS Edge **0.2.5 or newer**:
+With RobotOS Edge **0.2.6 or newer**:
 
 ```sh
 robotos memory-firmware --port COM5
+robotos memory-firmware --build-only --board es3c28p --web
+robotos memory-firmware --build-only --board ws28p --version 0.3.8
+robotos memory-firmware --source studio --runtime-only --web
 robotos memory-firmware --port COM5 --watch
 robotos memory-firmware --port COM5 --web
 robotos memory-firmware --port COM17 --json
@@ -28,8 +31,21 @@ so its memory baseline includes that instrumentation overhead.
 
 `--web` opens a local-only dashboard with a live timeline, pool selection,
 pause-view and JSON export. Keep the terminal running. `--demo --web` provides
-clearly labelled synthetic data without opening a board. Pause Studio automatic
-connection before using the serial CLI.
+clearly labelled synthetic data without opening a board. Build-only reports never
+access USB or Studio. Runtime defaults to Studio's existing serial owner when it
+is connected; direct USB needs an available port. Update Studio to use shared
+diagnostics, or pause its connection before selecting `--source usb`.
+
+Each bundle's manifest includes optional `buildMemory` summary and SHA-256 metadata
+for `memory-report.json`. Reports contain sanitized linker regions, sections,
+components and object-file contributions generated from the matching compiler
+outputs. No ELF, map, private source paths or model data is published. Old flashing
+clients remain compatible. Static allocations are separate from runtime usage.
+Firmware 0.3.8 exposes its ELF identifier for exact running-image verification;
+custom images with the same version are not assumed to match published reports.
+Use `--bundle PATH` for local/offline reports; verified cached reports also work
+when the network is unavailable. Older tags without build reports remain valid
+flash releases and are explicitly reported as lacking compiler analysis.
 
 ## Flash a board
 

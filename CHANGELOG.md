@@ -1,5 +1,18 @@
 # Firmware releases
 
+## 0.3.8 — 2026-11-29
+
+- Compiler memory summaries and detailed component/object contributions in
+  checksum-verified manifest-linked reports for both boards.
+- Application ELF SHA-256 exposed as two bounded read-only diagnostic fields.
+  Wire protocol and flash layout remain unchanged.
+- SDK 0.2.6 adds port-free compiler analysis and shared runtime access through
+  Studio, plus offline bundles/cache, identity checks and combined web reports.
+- Both board builds and live Studio-owned runtime reads verified. Published
+  reports contain sanitized names rather than private build paths.
+- Both boards' NVS and model partitions were byte-identical before and after
+  this update. No new phone BLE duration or speech accuracy claim.
+
 ## 0.3.7 — 2026-11-29
 
 - Versioned memory diagnostics through the existing ParamCmd/ParamEvent wire
