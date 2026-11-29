@@ -1,5 +1,22 @@
 # Firmware releases
 
+## 0.3.15 — 2026-11-29
+
+- Three tap-to-cycle HMI layouts on KWS and ML, with independent persistent
+  preferences, fixed numeric slots and dynamic class labels/colors.
+- KWS gain and 10–90% recognition-threshold controls replace action buttons.
+  Slider drags do not switch layouts; settings persist only on release.
+- KWS Signal First shows measured RMS history. ML reports Studio/USB execution,
+  real ranked scores, waiting/stale states, latency and inference count.
+- Add bounded, nonpersistent Motion class/score telemetry using existing ParamCmd
+  strings. Score vectors match the model and inference run; old hosts remain
+  compatible with top-result display. Protocol remains 3.
+- Both board builds and flashes passed image identity/heap-integrity checks.
+  Model and NVS partitions are byte-identical to pre-flash backups. Native
+  layout/touch/2–16-class regressions and 21 host tests passed (2 ignored).
+  Existing Motion model runs in Studio Live at 50 Hz with no display warning.
+  Physical touch/appearance confirmation remains a user acceptance check.
+
 ## 0.3.14 — 2026-11-29
 
 - Metadata-driven class names, roles, order and colors; no RGB-word recognition

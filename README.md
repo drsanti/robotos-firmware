@@ -4,7 +4,7 @@ Canonical public distribution of the RobotOS board application for **es3c28p**
 (microphone/RGB LED) and **ws28p** (IMU/RTC). Firmware source remains in the
 private `drsanti/firmware-esp32-s3-dev` repository.
 
-Current release: **0.3.14**, wire protocol **3**.
+Current release: **0.3.15**, wire protocol **3**.
 
 The on-board HOME page follows the hardware inventory: es3c28p shows Voice + RGB,
 microphone levels and speech status; ws28p shows Motion + RTC, acceleration,
@@ -32,6 +32,27 @@ so changing digit counts do not move adjacent measurements. HOME uses a shared
 X/Y/Z sensor table, an RTC/battery information row where supported, and a TX/RX
 USB table with separate packet/error counts. Speech HOME retains microphone,
 RMS/Peak and recognition information in fixed fields.
+
+## KWS and ML visual layouts
+
+Tap the result area of **KWS** or **ML** to cycle Instrument Panel → Compact
+Gauges → Signal First → Instrument Panel. Three dots indicate the current view.
+Each page remembers its own layout across tab changes and restarts. Dragging a
+control never changes layout.
+
+KWS replaces the old action buttons with microphone gain (0–100%) and the speech
+recognition threshold (10–90%). Preview changes apply during a drag; persistence
+happens once on release. The threshold is not a VAD setting. The signal view
+shows measured microphone RMS history, not a reconstructed PCM waveform.
+
+ML remains explicitly **Studio / USB**. Compatible Studio hosts send the actual
+class score vector, class IDs and display colors. Compact Gauges shows up to
+three ranked classes; Signal First shows all classes for 2–3 outputs, or the top
+two plus the aggregate remaining score for larger models. Scores are quantized
+to 8 bits for display and are not an accuracy measurement. Older hosts retain
+the top result with an explicit unavailable-scores message. Missing updates are
+marked stale after three seconds. Wire protocol stays 3; metadata uses bounded,
+nonpersistent `motion.classes` and `motion.scores` string parameters.
 
 ## User-defined classes
 
