@@ -1,5 +1,23 @@
 # Firmware releases
 
+## 0.3.10 — 2026-11-29
+
+- Both boards omit WAVE. Legacy wave generators boot stopped; es3c28p no longer
+  continuously runs a startup rainbow. LED color pads and OFF remain available.
+- ws28p ML tab shows real Studio Motion predictions, confidence, model fingerprint,
+  latency and run count. Source is explicit; waiting/stale states avoid presenting
+  old results as current. This is a host-result display, not MCU Motion inference.
+- Bounded, validated, volatile display updates use the existing ParamCmd protocol.
+  Old hosts can continue IMU streaming; a compatible Studio host provides results.
+- Shared text palette separates labels, measurements, model identity and states.
+  Motion axis colors stay consistent and blue text is bright enough on black.
+- Both board builds, native UI/protocol regressions and Studio tests passed.
+  Physical checks confirmed WAVE removal, quiet startup and live ML results.
+- Final colored images passed running-image identity and allocator integrity
+  checks. Both NVS/model partitions and the existing Studio model artifacts
+  were unchanged. A live Studio IMU window retained 501 samples at 50 Hz
+  without missing grid samples while sending inference display updates.
+
 ## 0.3.9 — 2026-11-29
 
 - Board-aware HOME overview replaces the generic wave/LED demo dashboard.
