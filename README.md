@@ -4,7 +4,7 @@ Canonical public distribution of the RobotOS board application for **es3c28p**
 (microphone/RGB LED) and **ws28p** (IMU/RTC). Firmware source remains in the
 private `drsanti/firmware-esp32-s3-dev` repository.
 
-Current release: **0.3.15**, wire protocol **3**.
+Current release: **0.3.16**, wire protocol **3**.
 
 The on-board HOME page follows the hardware inventory: es3c28p shows Voice + RGB,
 microphone levels and speech status; ws28p shows Motion + RTC, acceleration,
@@ -37,6 +37,8 @@ RMS/Peak and recognition information in fixed fields.
 
 Tap the result area of **KWS** or **ML** to cycle Instrument Panel → Compact
 Gauges → Signal First → Instrument Panel. Three dots indicate the current view.
+Gauges, bars and swatches retain the exact user-defined RGB. Dark text uses a
+lighter tint of its class color; black text uses white for contrast.
 Each page remembers its own layout across tab changes and restarts. Dragging a
 control never changes layout.
 
@@ -46,9 +48,11 @@ happens once on release. The threshold is not a VAD setting. The signal view
 shows measured microphone RMS history, not a reconstructed PCM waveform.
 
 ML remains explicitly **Studio / USB**. Compatible Studio hosts send the actual
-class score vector, class IDs and display colors. Compact Gauges shows up to
-three ranked classes; Signal First shows all classes for 2–3 outputs, or the top
-two plus the aggregate remaining score for larger models. Scores are quantized
+class score vector, class IDs and display colors. Both Compact Gauges and Signal
+First show the highest-scoring three classes, or both classes for a two-class
+model. A heading such as Top 3 of 10 states how many outputs are shown. Scores
+keep their original values; the displayed subset is not renormalized. Ties follow
+model order, and row geometry remains fixed as rankings change. Scores are quantized
 to 8 bits for display and are not an accuracy measurement. Older hosts retain
 the top result with an explicit unavailable-scores message. Missing updates are
 marked stale after three seconds. Wire protocol stays 3; metadata uses bounded,

@@ -1,5 +1,22 @@
 # Firmware releases
 
+## 0.3.16 — 2026-11-29
+
+- Both ML score layouts display the actual top three classes, with Top N of M
+  context for 2–16 model outputs. Two-class models use two rows. Scores retain
+  their original values; no combined Other class or subset renormalization.
+- Equal scores follow model order. Labels, bars and percentage columns occupy
+  fixed slots; class names/colors remain metadata-driven.
+- Fix blue/dark class gauges being replaced with white. Gauge/bar graphics keep
+  exact RGB; text uses a brighter tint for dark hues and white for pure black.
+- Native regressions cover every supported count, ranked selection and ordering,
+  long IDs, bounds, tie handling, and exact-blue gauge pixels.
+- Both boards rebuilt/flashed and passed image verification and heap integrity.
+  Model partitions remain byte-identical. Configuration is retained, including
+  the changed KWS layout preference; ws28p refreshed its PHY calibration data.
+  Existing Studio Motion Live was restored at 50 Hz without display warnings.
+  Physical TFT appearance remains a user acceptance check.
+
 ## 0.3.15 — 2026-11-29
 
 - Three tap-to-cycle HMI layouts on KWS and ML, with independent persistent

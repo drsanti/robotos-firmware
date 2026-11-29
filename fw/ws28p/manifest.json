@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "board": "ws28p",
-  "version": "0.3.15",
+  "version": "0.3.16",
   "protocol": 3,
-  "releaseRef": "v0.3.15",
+  "releaseRef": "v0.3.16",
   "files": {
     "flash_args": {
       "size": 124,
@@ -18,8 +18,8 @@
       "sha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50"
     },
     "robotos_board.bin": {
-      "size": 1632576,
-      "sha256": "60e1bac58bc5ecf09949e382d47fa2d14bf40f0f4c16bd902bf40b42f707d8d1"
+      "size": 1633152,
+      "sha256": "5ca5b40ece2e48caa34f16550755379bff95a4cf509ee9194bf34101a786c660"
     },
     "flasher_args.json": {
       "size": 791,
@@ -27,21 +27,21 @@
     },
     "firmware-capabilities.json": {
       "size": 324,
-      "sha256": "255a1d4874dd2b888116607d8e54c755a75c09401f71c420bd99d4caa7d7930b"
+      "sha256": "0d030fe3408d39af307ca0d6ab4f43abf51d54ca6bec4c71b8e4dde0997b0ade"
     }
   },
   "buildMemory": {
     "file": "memory-report.json",
     "size": 274526,
-    "sha256": "e41cac881db5fdc150870d82a2252dd454fd6d89a0daf57f98539ef8f4e857a9",
-    "imageBytes": 1632576,
+    "sha256": "367062b3787c95cffb1729a1c26e8484c7b6af5fab9fefce25e933f1a19884cd",
+    "imageBytes": 1633152,
     "regions": [
       {
         "name": "Flash Code",
-        "used": 1266934,
+        "used": 1267506,
         "capacity": null,
         "sections": {
-          ".text": 1266934
+          ".text": 1267506
         }
       },
       {

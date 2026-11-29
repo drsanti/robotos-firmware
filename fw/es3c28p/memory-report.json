@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "board": "es3c28p",
-  "version": "0.3.15",
+  "version": "0.3.16",
   "source": "esp-idf-size",
-  "appSha256": "46900230419ea31fed38ea78e65c758e850d2c18ff91379322ad3522e75bcbce",
-  "elfSha256": "846a94b5f066ff777af6cb51c860d56cc438591d0141def4fb944f7b2b7dab4b",
-  "imageBytes": 1648672,
-  "linkedBytes": 1648552,
+  "appSha256": "fcfd9e8f179ac8b1acc4855ce8c7524cc3abdddea424d8cb16e190412081a62a",
+  "elfSha256": "1890cfc1b5c61d99f34826033eb7b4ec4c22537a174033b15ea8fcec0b9ef031",
+  "imageBytes": 1649248,
+  "linkedBytes": 1649124,
   "regions": [
     {
       "name": "Flash Code",
-      "used": 1274914,
+      "used": 1275486,
       "capacity": null,
       "sections": {
-        ".text": 1274914
+        ".text": 1275486
       }
     },
     {
@@ -86,10 +86,10 @@
     },
     {
       "name": "libmain.a",
-      "size": 132029,
+      "size": 132599,
       "memory": {
         "DIRAM": 68151,
-        "Flash Code": 52202,
+        "Flash Code": 52772,
         "External RAM": 9748,
         "Flash Data": 1928,
         "IRAM": 0,
@@ -2700,6 +2700,19 @@
       }
     },
     {
+      "name": "page_kws.c.obj",
+      "size": 3639,
+      "memory": {
+        "Flash Code": 3627,
+        "Flash Data": 12,
+        "IRAM": 0,
+        "DIRAM": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
       "name": "esp_wpa3.c.obj",
       "size": 3624,
       "memory": {
@@ -2708,6 +2721,19 @@
         "DIRAM": 8,
         "IRAM": 0,
         "Flash Data": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
+      "name": "page_motion_ml.c.obj",
+      "size": 3594,
+      "memory": {
+        "Flash Code": 3134,
+        "DIRAM": 424,
+        "Flash Data": 36,
+        "IRAM": 0,
+        "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
       }
@@ -2791,19 +2817,6 @@
       }
     },
     {
-      "name": "page_kws.c.obj",
-      "size": 3383,
-      "memory": {
-        "Flash Code": 3371,
-        "Flash Data": 12,
-        "IRAM": 0,
-        "DIRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
       "name": "spi_hal_iram.c.obj",
       "size": 3335,
       "memory": {
@@ -2811,19 +2824,6 @@
         "IRAM": 100,
         "Flash Code": 0,
         "Flash Data": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "page_motion_ml.c.obj",
-      "size": 3280,
-      "memory": {
-        "Flash Code": 2820,
-        "DIRAM": 424,
-        "Flash Data": 36,
-        "IRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
