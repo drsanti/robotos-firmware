@@ -1,0 +1,79 @@
+{
+  "scope": "Historical Windows checkpoint, not an approved merge/release",
+  "date": "2026-11-30",
+  "repository": "drsanti/robotos-firmware",
+  "originalBranch": "main",
+  "originalHead": "54d3112d099f5af8ea013b1895c988078c362b88",
+  "snapshotBranch": "handoff/windows-2026-11-30",
+  "textLineEndings": "LF normalized in snapshot; originals unchanged",
+  "noCiChanges": true,
+  "noHardwareOperations": true,
+  "files": [
+    {
+      "path": "fw/es3c28p/firmware-capabilities.json",
+      "originalSha256": "eb1e2569104f953625b7eb97a28643a73d2751e71f199bfa9556bcb5670c422a",
+      "snapshotSha256": "eb1e2569104f953625b7eb97a28643a73d2751e71f199bfa9556bcb5670c422a",
+      "kind": "tracked-change"
+    },
+    {
+      "path": "fw/es3c28p/manifest.json",
+      "originalSha256": "2804c51204f083dd92df0356486f35b37f6536f149cd5befcae4c4fa83575bed",
+      "snapshotSha256": "2804c51204f083dd92df0356486f35b37f6536f149cd5befcae4c4fa83575bed",
+      "kind": "tracked-change"
+    },
+    {
+      "path": "fw/es3c28p/memory-report.json",
+      "originalSha256": "45d74693e075b887ac8ca5a4f83e08cb7cf6962ca6abb20a723e88dd637248aa",
+      "snapshotSha256": "45d74693e075b887ac8ca5a4f83e08cb7cf6962ca6abb20a723e88dd637248aa",
+      "kind": "tracked-change"
+    },
+    {
+      "path": "fw/es3c28p/robotos_board.bin",
+      "originalSha256": "8febb2894ccc815c03ec7add45956201d1d40a83895bdca083933be4301fcea9",
+      "snapshotSha256": "8febb2894ccc815c03ec7add45956201d1d40a83895bdca083933be4301fcea9",
+      "kind": "tracked-change"
+    },
+    {
+      "path": "fw/ws28p/firmware-capabilities.json",
+      "originalSha256": "f5666dcd8a3f00afb786091a35e52e40e94133bab89a98bb1dac612ebd099692",
+      "snapshotSha256": "f5666dcd8a3f00afb786091a35e52e40e94133bab89a98bb1dac612ebd099692",
+      "kind": "tracked-change"
+    },
+    {
+      "path": "fw/ws28p/manifest.json",
+      "originalSha256": "2852db51be1fbb9a0c710fa693d8f04e5d0394d0e4eee6cd66b3f3a4a037d922",
+      "snapshotSha256": "2852db51be1fbb9a0c710fa693d8f04e5d0394d0e4eee6cd66b3f3a4a037d922",
+      "kind": "tracked-change"
+    },
+    {
+      "path": "fw/ws28p/memory-report.json",
+      "originalSha256": "5ab011384706f7fac1fa4d8f20c56822163fda19d7b71ae6f297f0ee02e6d502",
+      "snapshotSha256": "5ab011384706f7fac1fa4d8f20c56822163fda19d7b71ae6f297f0ee02e6d502",
+      "kind": "tracked-change"
+    },
+    {
+      "path": "fw/ws28p/robotos_board.bin",
+      "originalSha256": "c5bd15b0648f917c0877c857c7f5b3a9dcfa2d83a8ff991c62434760fb4862fb",
+      "snapshotSha256": "c5bd15b0648f917c0877c857c7f5b3a9dcfa2d83a8ff991c62434760fb4862fb",
+      "kind": "tracked-change"
+    }
+  ],
+  "excluded": [],
+  "verification": {
+    "checks": [
+      {
+        "command": "python tools/manifest.py",
+        "exit": 0,
+        "boards": 2,
+        "note": "All six files per board verified; no release/tag/main update"
+      }
+    ],
+    "nativeHardware": "NOT_RUN",
+    "independentReview": "PENDING",
+    "snapshotWhitespaceCheck": {
+      "exit": 0,
+      "diagnostics": [],
+      "note": "Historical source retained; no whitespace cleanup in preservation checkpoint"
+    }
+  }
+}

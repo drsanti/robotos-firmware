@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "board": "ws28p",
-  "version": "0.3.16",
+  "version": "0.3.17",
   "source": "esp-idf-size",
-  "appSha256": "5ca5b40ece2e48caa34f16550755379bff95a4cf509ee9194bf34101a786c660",
-  "elfSha256": "dda093038a92433e60c386b72aa932eeb35f08489ae40fafff15620ca699ee4d",
-  "imageBytes": 1633152,
-  "linkedBytes": 1633032,
+  "appSha256": "c5bd15b0648f917c0877c857c7f5b3a9dcfa2d83a8ff991c62434760fb4862fb",
+  "elfSha256": "86c7422d6a3a527ae5e5d5a5ae42956dde9893e995469e630f5dbf701b198ebe",
+  "imageBytes": 1633232,
+  "linkedBytes": 1633108,
   "regions": [
     {
       "name": "Flash Code",
-      "used": 1267506,
+      "used": 1267582,
       "capacity": null,
       "sections": {
-        ".text": 1267506
+        ".text": 1267582
       }
     },
     {
@@ -86,10 +86,10 @@
     },
     {
       "name": "libmain.a",
-      "size": 132478,
+      "size": 132556,
       "memory": {
-        "DIRAM": 68149,
-        "Flash Code": 52788,
+        "DIRAM": 68153,
+        "Flash Code": 52862,
         "External RAM": 9748,
         "Flash Data": 1793,
         "IRAM": 0,
@@ -203,9 +203,9 @@
     },
     {
       "name": "librobotos_fw.a",
-      "size": 72547,
+      "size": 72549,
       "memory": {
-        "Flash Code": 34066,
+        "Flash Code": 34068,
         "DIRAM": 21624,
         "External RAM": 13424,
         "Flash Data": 3433,
@@ -2389,9 +2389,9 @@
     },
     {
       "name": "gfx.c.obj",
-      "size": 4277,
+      "size": 4279,
       "memory": {
-        "Flash Code": 2708,
+        "Flash Code": 2710,
         "Flash Data": 1569,
         "IRAM": 0,
         "DIRAM": 0,
@@ -5209,6 +5209,19 @@
       }
     },
     {
+      "name": "st7789.c.obj",
+      "size": 1180,
+      "memory": {
+        "Flash Code": 952,
+        "Flash Data": 208,
+        "DIRAM": 20,
+        "IRAM": 0,
+        "External RAM": 0,
+        "RTC FAST": 0,
+        "RTC SLOW": 0
+      }
+    },
+    {
       "name": "ieee80211_power.o",
       "size": 1177,
       "memory": {
@@ -5411,19 +5424,6 @@
         "Flash Data": 92,
         "IRAM": 0,
         "DIRAM": 0,
-        "External RAM": 0,
-        "RTC FAST": 0,
-        "RTC SLOW": 0
-      }
-    },
-    {
-      "name": "st7789.c.obj",
-      "size": 1102,
-      "memory": {
-        "Flash Code": 878,
-        "Flash Data": 208,
-        "DIRAM": 16,
-        "IRAM": 0,
         "External RAM": 0,
         "RTC FAST": 0,
         "RTC SLOW": 0
