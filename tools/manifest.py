@@ -8,7 +8,7 @@ BOARDS=('es3c28p','ws28p')
 def manifest(root,board):
     folder=root/'fw'/board
     image=(folder/'robotos_board.bin').read_bytes()
-    versions=set(re.findall(rb'robotos-fw/(\d+\.\d+\.\d+)',image))
+    versions=set(re.findall(rb'robotos-fw/(\d+\.\d+\.\d+(?:-[A-Za-z0-9.]+)?)',image))
     if len(versions)!=1: raise ValueError(f'{board}: expected one firmware identity')
     version=versions.pop().decode()
     sha=lambda name:hashlib.sha256((folder/name).read_bytes()).hexdigest()
