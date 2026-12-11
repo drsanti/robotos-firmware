@@ -18,8 +18,8 @@
       "sha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50"
     },
     "robotos_board.bin": {
-      "size": 1646704,
-      "sha256": "484910b249bd4d85caacfb062d80d3c2ba2d7da0bb9adc8eda75b59e7183a190"
+      "size": 1646768,
+      "sha256": "dc2418fc53c18c3fdde76b7dc2754e0e52b338d8058741e9b89d0f73b5ed885a"
     },
     "flasher_args.json": {
       "size": 791,
@@ -27,7 +27,7 @@
     },
     "firmware-capabilities.json": {
       "size": 323,
-      "sha256": "9bcf4a7501e2b186d01dabf835bde3ccaf8e4e6a67b4e009b8bf63735a5b5c0d"
+      "sha256": "e8cf79226b4249d88aa02a42785531b32c3a6a52946c8e58a17d299d726e84a4"
     }
   }
 }
