@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "board": "ws28p",
-  "version": "0.4.1-rc1",
+  "version": "0.4.1-rc2",
   "protocol": 3,
-  "releaseRef": "v0.4.1-rc1",
+  "releaseRef": "v0.4.1-rc2",
   "files": {
     "flash_args": {
       "size": 124,
@@ -11,23 +11,92 @@
     },
     "bootloader.bin": {
       "size": 21120,
-      "sha256": "138bb3db12028a675f8140890904e2bcffafb054bc9a6f61f15c4198396475f8"
+      "sha256": "d774af879356ccaade947c358015593571fb1413092fad87390464a272841501"
     },
     "partition-table.bin": {
       "size": 3072,
       "sha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50"
     },
     "robotos_board.bin": {
-      "size": 1646768,
-      "sha256": "dc2418fc53c18c3fdde76b7dc2754e0e52b338d8058741e9b89d0f73b5ed885a"
+      "size": 1647216,
+      "sha256": "e6461f604b63e337d77b1d42c2c3cfa930fbb707fff374fcd24f0d392470fa8c"
     },
     "flasher_args.json": {
       "size": 791,
       "sha256": "e10840b95708bb37559b5b7338317df0c9d9da3e8fcf68d2b54846c84671ea3c"
     },
     "firmware-capabilities.json": {
-      "size": 323,
-      "sha256": "e8cf79226b4249d88aa02a42785531b32c3a6a52946c8e58a17d299d726e84a4"
+      "size": 324,
+      "sha256": "184fed9ab6791fef62ecc738e8be50059662e18297284dd07a6aa4dab1776170"
     }
+  },
+  "buildMemory": {
+    "file": "memory-report.json",
+    "size": 276622,
+    "sha256": "284d9db3a484099f3a6a520a4bf73781730ee9b3ea8e6c4abbe8f9ecb31bcbaf",
+    "imageBytes": 1647216,
+    "regions": [
+      {
+        "name": "Flash Code",
+        "used": 1280466,
+        "capacity": null,
+        "sections": {
+          ".text": 1280466
+        }
+      },
+      {
+        "name": "Flash Data",
+        "used": 231764,
+        "capacity": null,
+        "sections": {
+          ".rodata": 231492,
+          ".appdesc": 256,
+          ".tdata": 16
+        }
+      },
+      {
+        "name": "DIRAM",
+        "used": 228014,
+        "capacity": 341760,
+        "sections": {
+          ".bss": 109568,
+          ".text": 90963,
+          ".data": 27483
+        }
+      },
+      {
+        "name": "External RAM",
+        "used": 78228,
+        "capacity": null,
+        "sections": {
+          ".bss": 78228
+        }
+      },
+      {
+        "name": "IRAM",
+        "used": 16384,
+        "capacity": 16384,
+        "sections": {
+          ".text": 15356,
+          ".vectors": 1028
+        }
+      },
+      {
+        "name": "RTC SLOW",
+        "used": 36,
+        "capacity": 8192,
+        "sections": {
+          ".force_slow": 36
+        }
+      },
+      {
+        "name": "RTC FAST",
+        "used": 24,
+        "capacity": 8192,
+        "sections": {
+          ".rtc_reserved": 24
+        }
+      }
+    ]
   }
 }
