@@ -7,7 +7,7 @@
   "files": {
     "flash_args": {
       "size": 124,
-      "sha256": "3290356a151c6e20a61d3e8c02fcb8cb5fba8692dc6021940384177caece2bc4"
+      "sha256": "6cc70d126226b41b1a4fe10c30baaac918bae44b441662e5e9e050d055a82ff0"
     },
     "bootloader.bin": {
       "size": 21120,
@@ -18,8 +18,8 @@
       "sha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50"
     },
     "robotos_board.bin": {
-      "size": 1663312,
-      "sha256": "bcd17c24431da44618162dc80578fda69dab6557c8c2a10e6e310e7814ec63d1"
+      "size": 1655072,
+      "sha256": "a9076cece928f323af37ee7fe98669efd8c748549a7f660320f83be6b0c88608"
     },
     "flasher_args.json": {
       "size": 791,
@@ -27,7 +27,7 @@
     },
     "firmware-capabilities.json": {
       "size": 324,
-      "sha256": "7289b8b01b8cdbe1289ac7c4179a7ed8d9697c673ec3655f23bc7afeaa3d4281"
+      "sha256": "24e97b3e793811028ce0cef1912aabcbdb33d1176da3579974473d762a194903"
     }
   },
   "buildMemory": {

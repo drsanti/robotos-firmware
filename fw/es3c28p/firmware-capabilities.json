@@ -2,7 +2,7 @@
   "application": "robotos_board",
   "board": "es3c28p",
   "flashSize": "16MB",
-  "appSha256": "bcd17c24431da44618162dc80578fda69dab6557c8c2a10e6e310e7814ec63d1",
+  "appSha256": "a9076cece928f323af37ee7fe98669efd8c748549a7f660320f83be6b0c88608",
   "partitionSha256": "3930e424680081ffcd30c2e0caf488d15ff780d843d1ec6a4b1b98b6f7ef1c50",
   "speechRtm2": true,
   "speechGraph": true,
