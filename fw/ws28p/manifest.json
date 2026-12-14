@@ -26,15 +26,15 @@
       "sha256": "e10840b95708bb37559b5b7338317df0c9d9da3e8fcf68d2b54846c84671ea3c"
     },
     "firmware-capabilities.json": {
-      "size": 323,
-      "sha256": "cae30d45ff445b8afb59b470a942abdc28a24b197dd2d9248d72d5746657f42a"
+      "size": 324,
+      "sha256": "5a1acf23d27369a879273e7069d7806d6044009f560ffdbfe2914199757ed3e2"
     }
   },
   "buildMemory": {
     "file": "memory-report.json",
-    "size": 276622,
-    "sha256": "284d9db3a484099f3a6a520a4bf73781730ee9b3ea8e6c4abbe8f9ecb31bcbaf",
-    "imageBytes": 1647216,
+    "size": 290537,
+    "sha256": "6d3510fccac0aa1011c65095d3f4c863f511e6f06f5eca5109e3a39e6d13e292",
+    "imageBytes": 1649264,
     "regions": [
       {
         "name": "Flash Code",

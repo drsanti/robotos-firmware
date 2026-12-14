@@ -32,9 +32,9 @@
   },
   "buildMemory": {
     "file": "memory-report.json",
-    "size": 278453,
-    "sha256": "0a80e9d45a0f8c02f00264d250f6cb211c419f0bd18427d2e258f00388df7fca",
-    "imageBytes": 1663312,
+    "size": 292459,
+    "sha256": "6955b7ef4d5f3cdecbc918344d43ca721f721695acb81a05d7b688b7fc25c357",
+    "imageBytes": 1655072,
     "regions": [
       {
         "name": "Flash Code",

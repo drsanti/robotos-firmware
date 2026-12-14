@@ -3,9 +3,9 @@
   "board": "es3c28p",
   "version": "0.4.1-rc2",
   "source": "esp-idf-size",
-  "appSha256": "bcd17c24431da44618162dc80578fda69dab6557c8c2a10e6e310e7814ec63d1",
+  "appSha256": "a9076cece928f323af37ee7fe98669efd8c748549a7f660320f83be6b0c88608",
   "elfSha256": "5e7822df49386f8aa6c8803a4951300b8701d1aab7a15a276a55ce07288beb26",
-  "imageBytes": 1663312,
+  "imageBytes": 1655072,
   "linkedBytes": 1663200,
   "regions": [
     {

@@ -3,9 +3,9 @@
   "board": "ws28p",
   "version": "0.4.1-rc2",
   "source": "esp-idf-size",
-  "appSha256": "e6461f604b63e337d77b1d42c2c3cfa930fbb707fff374fcd24f0d392470fa8c",
+  "appSha256": "733ad70efdf8da55c5a72a2af4feadd80667cab01460ab799a93bfe1eba9e02d",
   "elfSha256": "695b6184c3c3f7310b739c3b5c68231bd6aa462af7e2759bb66eedb30cda0cc5",
-  "imageBytes": 1647216,
+  "imageBytes": 1649264,
   "linkedBytes": 1647096,
   "regions": [
     {
